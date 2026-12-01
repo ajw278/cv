@@ -45,11 +45,11 @@ PROVIDERS = {
     "scix": {
         "base":    "https://scixplorer.org/v1",
         "key":     os.getenv("SCIX_API_KEY"),
-        "library": os.getenv("SCIX_LIBRARY_ID", "Ziwc_DaXT5KtyLxi8e9FQA"),
+        "library": os.getenv("SCIX_LIBRARY_ID", "PK0RWOWOTIKWfo-5Fck9sg"),
     },
 }
 # Order in which providers are tried when none is forced explicitly.
-PROVIDER_PRIORITY = ["ads", "scix"]
+PROVIDER_PRIORITY = ["scix", "ads"]
 
 # The full publication list lives only in the long CV; the short CV just
 # quotes the summary stats (h-index / citations / first-author count).
